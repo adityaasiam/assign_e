@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "783091376144",
+    "project_id": "emart-da76b",
+    "storage_bucket": "emart-da76b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:783091376144:android:32157c3cd2592ad1a72a95",
+        "android_client_info": {
+          "package_name": "com.example.app_e"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "783091376144-0da7u19dk8qo75n4luctu02s88ib5dfc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.app_e",
+            "certificate_hash": "bf45ea3db0a3053a108253e60f5fabb424acd154"
+          }
+        },
+        {
+          "client_id": "783091376144-1rabtm6ic9achvkg6suf2nmt5itu434p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.app_e",
+            "certificate_hash": "6bcb16735691016bd7027d45bf05ae73bc021034"
+          }
+        },
+        {
+          "client_id": "783091376144-kdh0rslmvhov881ankqir1vfj7s6fkca.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvX9R2bbFVW43QeQDOKih1tYI24ZfYWnk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "783091376144-j792l32ecaatjpt2fcll8f5ipu8i0oom.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "783091376144-i3ch7l4fq8v0k9omnl3fnqcnpuntjng5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.appe"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
